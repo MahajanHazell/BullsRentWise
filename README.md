@@ -2,6 +2,8 @@
 
 **UB Student Rental Risk Checker** - Quickly scan Buffalo rental addresses for 311 complaints and weather-related risks.
 
+> **Note:** This repository is based on the original [BullsRentWise](https://github.com/ShubhamSoni09/BullsRentWise) project by Shubham Vikas Soni. This fork maintains the link to the original repository for collaboration and updates.
+
 ## What It Does
 
 BullsRentWise helps UB students quickly scan a Buffalo rental address for:
